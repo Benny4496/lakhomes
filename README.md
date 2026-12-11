@@ -74,3 +74,9 @@ General, demo, product and service message templates are defined in `src/utils/c
 ## Before production / deployment
 
 Confirm the WhatsApp number and account, approve company/vision/feature/service copy, confirm product details and availability, and supply any approved partner logos/names/URLs. Remove or replace all visible draft notices after that review. The built `dist/` folder can be deployed to any static hosting provider; configure the host to serve `index.html` for the site root.
+
+## Deploying to GitHub Pages
+
+The `.github/workflows/deploy.yml` workflow builds the site and deploys it to GitHub Pages whenever a commit is pushed to `main` (or when manually run from the Actions tab). Vite uses the `/lakhomes/` base path in GitHub Actions so local images and the favicon resolve from this repository's Pages URL.
+
+One-time repository setup: open **Settings → Pages** and set the build/deployment source to **GitHub Actions**. Then push to `main` or run **Deploy Lak Home to GitHub Pages** from the Actions tab. Once the workflow succeeds, the site is available at `https://benny4496.github.io/lakhomes/`.

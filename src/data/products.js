@@ -1,3 +1,5 @@
+import { PRODUCT_IMAGE_BASE } from '../utils/constants.js'
+
 const sampleImageDescriptions = [
   'Dark wood entrance door with decorative glass panels',
   'Charcoal-gray entrance door with simple horizontal panels',
@@ -15,7 +17,7 @@ export const products = Array.from({ length: 7 }, (_, index) => {
     id: `sample-door-${number}`,
     name: `Sample Door ${number}`,
     category: 'Door image',
-    image: `/images/products/product-${number}.jpg`,
+    image: `${PRODUCT_IMAGE_BASE}/product-${number}.jpg`,
     imageAlt: `${sampleImageDescriptions[index]} — illustrative sample`,
     description:
       'Illustrative sample visual only. Product specifications, availability and pricing are not confirmed.',
