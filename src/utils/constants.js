@@ -1,0 +1,13 @@
+export const BRAND_NAME = 'Lak Home'
+export const BRAND_TAGLINE = 'Premium Doors & Home Solutions'
+export const BUSINESS_LOCATION = 'Thrissur, Kerala'
+export const FOUNDERS = ['Rafeeque', 'Scion']
+export const WHATSAPP_PHONE = '+9874563210'
+export const WHATSAPP_MESSAGES = {
+  general: 'Hello Lak Home, I would like to know more about your door collections.',
+  demo: 'Hello Lak Home, I would like to book a demo. Please share available dates and details.',
+}
+export const HERO_AUTOPLAY_INTERVAL = 6000
+export const HERO_IMAGE_BASE = '/images/hero'
+export const PRODUCT_IMAGE_BASE = '/images/products'
+export const LOGO_IMAGE = '/images/logo/Premium Gold Lak Home Logo.png'

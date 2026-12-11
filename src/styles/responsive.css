@@ -1,0 +1,173 @@
+@media (max-width: 900px) {
+  :root {
+    --header-height: 5.25rem;
+  }
+
+  .site-header {
+    padding-inline: var(--space-2);
+  }
+
+  .site-header__brand img {
+    width: 170px;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .site-nav-panel {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    border-top: 1px solid rgb(255 255 255 / 12%);
+    padding: var(--space-2);
+    background: var(--color-charcoal);
+    box-shadow: 0 14px 18px rgb(0 0 0 / 16%);
+  }
+
+  .site-nav-panel.is-open {
+    display: block;
+  }
+
+  .site-nav {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .site-nav li {
+    border-bottom: 1px solid rgb(255 255 255 / 10%);
+  }
+
+  .site-nav li:last-child {
+    border-bottom: 0;
+  }
+
+  .site-nav a {
+    display: block;
+    padding: 0.9rem 0.6rem;
+    font-size: 0.95rem;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 0.75fr);
+    gap: var(--space-3);
+  }
+
+  .hero__visual {
+    width: min(100%, 330px);
+  }
+
+  .feature-grid,
+  .product-grid,
+  .service-grid,
+  .partner-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr 0.8fr;
+    gap: var(--space-4);
+  }
+
+  .site-footer {
+    padding-inline: var(--space-3);
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    min-height: 4.75rem;
+  }
+
+  .site-header__brand img {
+    width: 145px;
+    max-height: 54px;
+  }
+
+  .header-demo {
+    min-height: 42px;
+    padding-inline: 0.9rem;
+    font-size: 0.72rem;
+  }
+
+  .menu-toggle {
+    width: 42px;
+    height: 42px;
+  }
+
+  .hero {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding: var(--space-6) var(--space-3);
+  }
+
+  .hero__copy h1 {
+    max-width: 12ch;
+    font-size: clamp(2.65rem, 13vw, 4.4rem);
+  }
+
+  .hero__visual {
+    width: min(78vw, 330px);
+    margin-inline: auto;
+  }
+
+  .hero__controls {
+    margin-top: var(--space-4);
+  }
+
+  .section {
+    padding-block: var(--space-6);
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .feature-grid,
+  .product-grid,
+  .service-grid,
+  .partner-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    min-height: 0;
+  }
+
+  .section-heading-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .collection-note {
+    margin: -1.5rem 0 var(--space-3);
+  }
+
+  .demo-section__inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .site-footer__main {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .whatsapp-button--floating {
+    right: max(0.75rem, env(safe-area-inset-right));
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    min-width: 50px;
+    min-height: 50px;
+    padding: 0.65rem 0.9rem;
+  }
+}
